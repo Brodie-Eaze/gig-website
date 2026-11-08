@@ -438,3 +438,18 @@ button { font: inherit; color: inherit; }
 .careers-band p { margin: 0; color: var(--ink-2); }
 @media (max-width: 860px) { .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); } .facts-wrap { padding-bottom: 72px; } }
 @media (max-width: 420px) { .facts dt { font-size: 36px; } .facts div { padding: 18px; } }
+
+/* GIG Academy: branded coming soon panel */
+.academy { padding: 120px 0 96px; }
+.academy-panel { position: relative; overflow: hidden; background: var(--brand); color: #fff; border-radius: calc(var(--radius) + 10px); padding: clamp(48px, 9vw, 112px) clamp(24px, 6vw, 80px); display: grid; justify-items: center; text-align: center; gap: 14px; }
+.academy-panel::before, .academy-panel::after { content: ""; position: absolute; border-radius: 50%; border: 2px solid rgba(255,255,255,0.18); pointer-events: none; }
+.academy-panel::before { width: 520px; height: 520px; top: -260px; right: -160px; }
+.academy-panel::after { width: 380px; height: 380px; bottom: -220px; left: -120px; }
+.academy-logo { width: clamp(96px, 14vw, 140px); height: auto; filter: brightness(0) invert(1); }
+.academy-kicker { font-size: 13px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #ffd7dc; margin-top: 8px; }
+.academy-panel h1 { margin: 0; font-size: clamp(48px, 9vw, 104px); line-height: 0.98; font-weight: 800; letter-spacing: -0.035em; }
+.academy-panel p { margin: 0; font-size: clamp(17px, 2vw, 21px); color: #ffe9ec; }
+.academy-panel .hero-ctas { margin-top: 18px; justify-content: center; position: relative; z-index: 1; }
+.academy-ghost { background: transparent; color: #fff; box-shadow: inset 0 0 0 2px rgba(255,255,255,0.7); }
+.academy-ghost:hover { background: rgba(255,255,255,0.12); }
+@media (max-width: 600px) { .academy { padding: 96px 0 64px; } }

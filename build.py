@@ -702,11 +702,18 @@ def privacy():
 
 def academy():
     body = f"""
-<section class="hero small">
-  <div class="wrap hero-inner">
-    <span class="eyebrow rise">GIG Academy</span>
-    <h1 class="rise d1">Coming<br><span class="brand-text">soon.</span></h1>
-    <div class="hero-ctas rise d2"><a class="btn btn-primary" href="/">Go home</a><a class="btn btn-secondary" href="/contact/">Get in touch</a></div>
+<section class="academy">
+  <div class="wrap">
+    <div class="academy-panel">
+      <img class="academy-logo rise" src="/assets/gig-logo.svg" alt="GIG" width="128" height="80">
+      <span class="academy-kicker rise d1">GIG Academy</span>
+      <h1 class="rise d1">Coming soon.</h1>
+      <p class="rise d2">Believing in the power of people.</p>
+      <div class="hero-ctas rise d2">
+        <a class="btn btn-light" href="https://careers.gig.live">See careers at GIG {arrow()}</a>
+        <a class="btn academy-ghost" href="/contact/">Get in touch</a>
+      </div>
+    </div>
   </div>
 </section>"""
     page("/gig-academy/", "GIG Academy | Coming soon", "GIG Academy is coming soon.", body, "/gig-academy/")
