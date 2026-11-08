@@ -397,6 +397,20 @@ def world_strip(exclude=None):
 </section>"""
 
 
+def careers_band():
+    return f"""
+<section class="section">
+  <div class="wrap careers-band reveal">
+    <div>
+      <span class="eyebrow">Careers</span>
+      <h2>Join the <span class="brand-text">team</span></h2>
+      <p>No experience needed. We train you and pay you from your first shift.</p>
+    </div>
+    <a class="btn btn-primary" href="https://careers.gig.live">See careers at GIG {arrow()}</a>
+  </div>
+</section>"""
+
+
 def cta_band():
     return f"""
 <section class="section cta-wrap">
@@ -510,9 +524,19 @@ def about():
     <div class="split-copy reveal">
       <span class="eyebrow">About</span>
       <h2>Establish relationships <span class="brand-text">and credibility</span></h2>
-      <p>GIG believes in investing in people, changing lives for the better, and making a difference in our World. People-to-people marketing has the power to create moments of genuine connection and real conversation. These authentic moments are good for our customers, our agents, and good for the brands we work with.</p>
+      <p>People-to-people marketing has the power to create moments of genuine connection and real conversation. These authentic moments are good for our customers, our agents, and good for the brands we work with.</p>
     </div>
     <div class="split-media duo reveal">{img("gig-12")}{img("gig-11")}</div>
+  </div>
+</section>
+<section class="facts-wrap">
+  <div class="wrap">
+    <dl class="facts reveal">
+      <div><dt>2002</dt><dd>The year we started on the Gold Coast</dd></div>
+      <div><dt>5</dt><dd>Countries our teams work in every day</dd></div>
+      <div><dt>50+</dt><dd>Nonprofits we raise regular giving for</dd></div>
+      <div><dt>4</dt><dd>Divisions under one operating standard</dd></div>
+    </dl>
   </div>
 </section>
 <section class="section tint">
@@ -535,7 +559,7 @@ def about():
     <div class="split-media reveal">{img("educate-engage-empower", "Educate, Engage, Empower")}</div>
   </div>
 </section>
-{world_strip()}
+{careers_band()}
 {cta_band()}"""
     page("/about-sales-and-marketing-agency/", "About GIG | Sales and marketing agency",
          "We empower every individual and brand we work with to thrive and be difference makers.", body, "/about-sales-and-marketing-agency/")

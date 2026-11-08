@@ -425,3 +425,15 @@ button { font: inherit; color: inherit; }
   .team-grid .person-body h3 { font-size: 16px; }
 }
 .person-body h3, .story-card h3 { line-height: 1.25; }
+
+/* About: numbers strip + careers band */
+.facts-wrap { padding: 0 0 96px; }
+.facts { margin: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.facts div { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; display: grid; gap: 6px; }
+.facts dt { font-size: 44px; font-weight: 800; letter-spacing: -0.03em; line-height: 1; color: var(--brand); font-variant-numeric: tabular-nums; }
+.facts dd { margin: 0; color: var(--ink-2); font-size: 15px; line-height: 1.45; }
+.careers-band { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px; }
+.careers-band h2 { font-size: clamp(30px, 4.3vw, 49px); line-height: 1.06; font-weight: 800; margin: 12px 0 10px; }
+.careers-band p { margin: 0; color: var(--ink-2); }
+@media (max-width: 860px) { .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); } .facts-wrap { padding-bottom: 72px; } }
+@media (max-width: 420px) { .facts dt { font-size: 36px; } .facts div { padding: 18px; } }
