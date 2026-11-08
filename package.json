@@ -1,0 +1,7 @@
+{
+  "name": "gig-site",
+  "private": true,
+  "description": "GIG website. Static pages built by build.py, served by server.js.",
+  "scripts": { "build": "python3 build.py", "start": "node server.js" },
+  "engines": { "node": ">=20" }
+}
