@@ -271,23 +271,6 @@ def footer():
     soc = "".join(f'<a href="{u}" target="_blank" rel="noopener noreferrer">{n}</a>' for n, u in SOCIAL)
     return f"""
 <footer class="site-footer">
-  <div class="wrap">
-    <div class="news-band">
-      <div class="news-copy">
-        <h4>Newsletter</h4>
-        <p>Join our newsletter to stay in touch with latest news</p>
-      </div>
-      <form class="news-form" data-form="newsletter" novalidate>
-        <div class="news-field">
-          <label class="sr" for="nl-email">Add your email</label>
-          <input id="nl-email" name="email" type="email" placeholder="Add your email" autocomplete="email" required maxlength="200">
-          <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-          <button class="btn btn-primary" type="submit">Subscribe {arrow()}</button>
-        </div>
-        <p class="form-msg" role="status"></p>
-      </form>
-    </div>
-  </div>
   <div class="wrap foot-grid">
     <div class="foot-brand">
       <img src="/assets/gig-logo.svg" alt="GIG" width="64" height="40">
@@ -299,7 +282,7 @@ def footer():
     <div><h4>Address</h4><ul class="addr">{addrs}</ul></div>
   </div>
   <div class="wrap foot-base">
-    <span>© {YEAR} gig - all rights reserved</span>
+    <span>© {YEAR} Global Interactive Group</span>
     <a href="/privacy-policy/">Privacy Policy</a>
   </div>
 </footer>
@@ -694,14 +677,13 @@ def contact():
   <div class="wrap form-split">
     <div class="reveal">
       <span class="eyebrow">Get in touch</span>
-      <h2>Get <span class="brand-text">in touch</span></h2>
-      <p class="lede left">If you have a question, comment or feedback for us please fill out the short form below and a member of our team will get back to you.</p>
+      <h2>Send us a <span class="brand-text">message</span></h2>
+      <p class="lede left">Looking for a job? Apply at <a href="https://careers.gig.live">careers.gig.live</a>.</p>
       <div class="offices">{offices}</div>
     </div>
     <div class="form-card reveal">{enquiry_form("contact")}</div>
   </div>
-</section>
-{world_strip()}"""
+</section>"""
     page("/contact/", "Contact | GIG", "Talk to us. GIG offices in Australia, the USA and Ireland.", body, "/contact/")
 
 
