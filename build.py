@@ -29,7 +29,7 @@ SERVICES = [
         "lead_img": "gig-1", "sub": "We want to give back and make an impact", "sub_img": "gig-23",
         "body": [
             "Growth and development are the cornerstones of GIG Commercial. Whether we’re growing the sales channels and brand reach of our commercial partners, or growing the careers, income and education of our talented agents – we are completely committed to giving back, and making an impact.",
-            "A huge key to our success has been our focus on education and the time we spend on it. We’re constantly upselling ourselves and our agents, and taking our commercial partners on the journey with us.",
+            "A huge key to our success has been our focus on education and the time we spend on it. We’re constantly upskilling ourselves and our agents, and taking our commercial partners on the journey with us.",
             "Education, development, results. That’s GIG Commercial.",
         ],
     },
@@ -37,7 +37,7 @@ SERVICES = [
         "slug": "fundraising", "name": "Fundraising",
         "blurb": "Providing people around the world with real opportunities to live full, meaningful lives - supporting the causes that matter to them.",
         "home_img": "fundraising-home-1", "list_img": "fundraising-home-1", "hero_img": "fundraising-hero-1",
-        "lead_img": "fundraising-2-1", "sub": "truthful connections", "sub_img": "fundraising-1",
+        "lead_img": "fundraising-2-1", "sub": "Truthful connections", "sub_img": "fundraising-1",
         "body": [
             "GIG Fundraising provides the platform and resources for effective and life-changing fundraising. We’ve built our committed team of fundraisers to excel in the field, engaging in education and development that means their activities have a considerable social impact.",
             "GIG Fundraising spreads to every corner of our businesses, giving every member of our team the opportunity to connect with the causes they feel passionate about.",
@@ -47,7 +47,7 @@ SERVICES = [
         "slug": "connect", "name": "Connect",
         "blurb": "Our highly trained call centre agents offer an enhanced customer service experience, creating on-the-phone moments for brand connection.",
         "home_img": "connect-home-2-1", "list_img": "group-3-1", "hero_img": "cover2-2",
-        "lead_img": "1-1-1", "sub": "we communicate your brand passion", "sub_img": "connect-2-1-1",
+        "lead_img": "1-1-1", "sub": "We communicate your brand passion", "sub_img": "connect-2-1-1",
         "body": [
             "Our call centres are a bit different – we give our operators the highest level of training, with a deep emphasis on enhancing customer experience at every turn.",
             "We focus on retention and quality control through an exceptional variety of sales and customer service activities – and we cover sales and outbound marketing requirements with proven results.",
@@ -575,11 +575,10 @@ def services():
 {page_hero("Services", "We believe in", "the power of people.", "GIG brings together industry-leading services in people-to-people marketing.", "services")}
 <section class="section">
   <div class="wrap">
-    {heading("Services", "Our companies", None, "GIG brings together industry-leading services in people-to-people marketing. We work with brands seeking authentic interaction with their audience – and we make it happen. It’s all about starting a new conversation, and making a difference.")}
+    {heading("Services", "Our companies", None, "We work with brands seeking authentic interaction with their audience, and we make it happen. It’s all about starting a new conversation, and making a difference.")}
     <div class="svc-rows">{rows}</div>
   </div>
 </section>
-{world_strip()}
 {cta_band()}"""
     page("/services/", "Services | GIG", "Commercial, Fundraising, Connect and Retail. Industry-leading services in people-to-people marketing.", body, "/services/")
 
@@ -608,7 +607,6 @@ def service_detail(s):
     <div class="mini-grid reveal">{others}</div>
   </div>
 </section>
-{world_strip()}
 {cta_band()}"""
     page(f"/services/{s['slug']}/", f"GIG {s['name']} | Services", s["blurb"], body, "/services/")
 
