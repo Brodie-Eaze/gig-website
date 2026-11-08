@@ -73,8 +73,8 @@ PEOPLE = [
     ("Barratt Kennett", "Sales Partner", "3-1", "387929416",
      "The best way to describe what it feels like to be a part of a family like this one is an overwhelming feeling of purpose. You get to do something you genuinely love, where it never actually feels like work."),
     ("Nicole Garces", "Executive Manager", "nicole-garces", "390688200",
-     "What attracted me most about sales is the opportunity to talk to so many different people every single day. Its truly the passion I have. It's not sitting in the office, it's every day a different dynamic."),
-    ("Cooper Cooper", "Team Leader", "1-1", "387930348",
+     "What attracted me most about sales is the opportunity to talk to so many different people every single day. It's truly the passion I have. It's not sitting in the office, it's every day a different dynamic."),
+    ("Cooper", "Team Leader", "1-1", "387930348",
      "This opportunity has changed my life in many ways. I’m just upgrading myself as a human being every day since I’m here. It’s just insane."),
     ("Luke Dann", "Executive Manager", "luke", "388202464",
      "I came from a military background. I think there was this atmosphere when I came in...Didn't really have any personal goal. But since I got here, even in my personal life I got more confidence to go my own way and to do what I always wanted to do but never would have."),
@@ -617,21 +617,20 @@ def people():
 {page_hero("GIG People", "We invest in the power of people.", "That’s how we make a difference", "Empowering the people we work with is essential to who we are and what we believe in.", "hero-bg-people2")}
 <section class="section">
   <div class="wrap">
-    {heading("GIG People", "People", None, "Empowering the people we work with is essential to who we are and what we believe in. We want to share some of their stories with you. Show you how individual lives can be positively changed when trusted and inspired.")}
+    {heading("GIG People", "People", None, "We want to share some of their stories with you. Show you how individual lives can be positively changed when trusted and inspired.")}
     <div class="people-grid">{tiles}</div>
   </div>
 </section>
 <section class="section tint" id="join">
-  <div class="wrap form-split">
-    <div class="reveal">
+  <div class="wrap careers-band reveal">
+    <div>
       <span class="eyebrow">People</span>
       <h2>Becoming a <span class="brand-text">GIG person</span></h2>
-      <p class="lede left">Come and be in our community. We are all about finding people with a spark - and giving them what they need to light up.</p>
+      <p>Come and be in our community. We are all about finding people with a spark, and giving them what they need to light up.</p>
     </div>
-    <div class="form-card reveal">{enquiry_form("join")}</div>
+    <a class="btn btn-primary" href="https://careers.gig.live">Start my application {arrow()}</a>
   </div>
 </section>
-{world_strip()}
 {cta_band()}"""
     page("/people/", "GIG People | Talent? Meet opportunity", "We invest in the power of people. That’s how we make a difference.", body, "/people/")
 
@@ -642,11 +641,10 @@ def team():
 {page_hero("The Team", "The people on our team", "make GIG what it is.", "The authenticity and integrity we strive for starts here.", "hero-bg-contact")}
 <section class="section">
   <div class="wrap">
-    {heading("The Team", "Team", None, "We believe that changing and improving people’s lives can be built in to every layer of your business; your team, your agents, your clients, your customers. Our executive team are a big part of this commitment to a positive company culture. The authenticity and integrity we strive for starts here.")}
+    {heading("The Team", "Team", None, "We believe that changing and improving people’s lives can be built into every layer of your business; your team, your agents, your clients, your customers. Our executive team are a big part of this commitment to a positive company culture.")}
     <div class="team-grid">{tiles}</div>
   </div>
 </section>
-{world_strip()}
 {cta_band()}"""
     page("/team/", "The Team | GIG", "The people on our team make GIG what it is.", body, "/team/")
 
