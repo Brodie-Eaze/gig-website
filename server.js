@@ -136,15 +136,37 @@ function enquiry(req, res) {
     const row = { at: new Date().toISOString(), kind, name: clean(d.name, 120), email, message: clean(d.message, 4000), consent: d.consent === true };
     const valid = kind && EMAIL.test(email) && (kind === 'newsletter' || (row.name && row.message && row.consent));
     if (!valid) return send(res, 400, '{"ok":false}', { 'content-type': 'application/json' });
-    fs.mkdirSync(DATA, { recursive: true });
-    fs.appendFile(path.join(DATA, 'enquiries.jsonl'), JSON.stringify(row) + '\n', (err) => {
-      if (err) return send(res, 500, '{"ok":false}', { 'content-type': 'application/json' });
-      // Saved first, so a mail outage never loses a submission. Mail result is logged (no personal data).
-      send(res, 200, '{"ok":true}', { 'content-type': 'application/json' });
-      mailEnquiry(row).then((status) => console.log(`enquiry ${kind} stored, email ${status}`));
-    });
+    // Sync write on the main thread, so it can never interleave with purgeOld() and lose a row.
+    try {
+      fs.mkdirSync(DATA, { recursive: true });
+      fs.appendFileSync(ENQUIRIES, JSON.stringify(row) + '\n');
+    } catch {
+      return send(res, 500, '{"ok":false}', { 'content-type': 'application/json' });
+    }
+    // Saved first, so a mail outage never loses a submission. Mail result is logged (no personal data).
+    send(res, 200, '{"ok":true}', { 'content-type': 'application/json' });
+    mailEnquiry(row).then((status) => console.log(`enquiry ${kind} stored, email ${status}`));
   });
 }
+
+// Privacy: form messages are kept for 12 months, then deleted. Runs at start and daily.
+const ENQUIRIES = path.join(DATA, 'enquiries.jsonl');
+const KEEP_MS = Number(process.env.KEEP_DAYS || 365) * 864e5;
+function purgeOld(now = Date.now()) {
+  let lines;
+  try { lines = fs.readFileSync(ENQUIRIES, 'utf8').split('\n').filter(Boolean); } catch { return 0; }
+  const keep = lines.filter((l) => {
+    try { return now - Date.parse(JSON.parse(l).at) < KEEP_MS; } catch { return true; } // never drop what we can't read
+  });
+  if (keep.length === lines.length) return 0;
+  const tmp = ENQUIRIES + '.tmp';
+  fs.writeFileSync(tmp, keep.map((l) => l + '\n').join(''));
+  fs.renameSync(tmp, ENQUIRIES);
+  console.log(`purged ${lines.length - keep.length} enquiries older than ${KEEP_MS / 864e5} days`);
+  return lines.length - keep.length;
+}
+purgeOld();
+setInterval(purgeOld, 864e5).unref();
 
 const server = http.createServer((req, res) => {
   const url = new URL(req.url, 'http://x');

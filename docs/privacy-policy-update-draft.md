@@ -29,5 +29,5 @@ The section then reads:
 
 ## Also worth deciding
 
-- **How long messages are kept.** The policy says information is destroyed or de-identified when no longer needed. The website currently keeps contact form messages with no end date. Pick a period (for example 12 months) and I will make the site delete older messages automatically.
+- **How long messages are kept.** The website now deletes contact form messages after 12 months (Brodie, 8 Nov 2026). GIG may want the policy to say so. Suggested line for the Security section: "Messages sent through our contact us form are deleted from our website's storage after 12 months." [Copies already emailed to hello@gig.live stay in that inbox until someone deletes them.]
 - **Who reads the messages.** Messages are emailed to hello@gig.live. If they should go somewhere else, the address is set on Railway.
