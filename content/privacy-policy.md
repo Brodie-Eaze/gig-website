@@ -14,9 +14,11 @@ We may use the information we collect from you in the following ways:
 #### Third Parties
 Where reasonable and practicable to do so, we will collect your Personal Information only from you. However, in some circumstances, third parties may provide GIG with information. GIG will take reasonable steps to inform you of any information provided to us by a third party.
 #### Disclosure of Personal Information
-GIG may disclose your Personal Information in circumstances, including the following: • Third parties where you consent to the use or disclosure; and • Where required or authorised by law.
+GIG may disclose your Personal Information in circumstances, including the following:
+- Third parties where you consent to the use or disclosure; and
+- Where required or authorised by law.
 #### Security of Personal Information
-Your Personal Information is stored in a manner that reasonably protects it from misuse, loss and unauthorised access, modification or disclosure. When your Personal Information is no longer needed for the purpose for which it was obtained. GIG will take reasonable steps to destroy or permanently de-identify your Personal Information.
+Your Personal Information is stored in a manner that reasonably protects it from misuse, loss and unauthorised access, modification or disclosure. When your Personal Information is no longer needed for the purpose for which it was obtained, GIG will take reasonable steps to destroy or permanently de-identify your Personal Information.
 #### Access to your Personal Information
 You may access the Personal Information we hold about you and update and/or correct it, subject to certain exceptions. If you wish to access your Personal Information, please contact us in writing.
 GIG will not charge any fee for your access to your Personal Information. To protect your Personal Information, we may require identification from you before releasing the requested information.
