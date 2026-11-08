@@ -217,6 +217,7 @@ button { font: inherit; color: inherit; }
 
 /* stories */
 .story-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.story-grid-2 { grid-template-columns: repeat(2, 1fr); max-width: 860px; margin-inline: auto; }
 .story-card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 8px 8px 20px; display: flex; flex-direction: column; transition: transform 0.25s ease, box-shadow 0.25s ease; }
 .story-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
 .story-card[hidden] { display: none; }

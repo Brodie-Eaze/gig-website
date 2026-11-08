@@ -656,7 +656,7 @@ def world():
 <section class="section">
   <div class="wrap">
     {heading("GIG World", "World", None, "From GIG Fundraising news to exciting activation events and inspiring stories from our agent and client network, this is what’s going on in the world of GIG.")}
-    <div class="story-grid" data-story-grid>{cards}</div>
+    <div class="story-grid story-grid-2" data-story-grid>{cards}</div>
   </div>
 </section>
 {cta_band()}"""
