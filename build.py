@@ -89,7 +89,7 @@ TEAM = [
 
 OFFICES = [
     ("Australia", "hello@gig.live", "Level 1, 20 Queensland Avenue Broadbeach Qld, 4218 AUSTRALIA"),
-    ("Sydney", None, "Level 1, 558 Pacific Highway St Leonards NSW, 2065 AUSTRALIA"),
+    ("Sydney", "hello@gig.live", "Level 1, 558 Pacific Highway St Leonards NSW, 2065 AUSTRALIA"),
     ("USA", "hellousa@gig.live", "5345 Towne Square Drive, Suite 260 Plano, TX 75024 USA"),
     ("EU", "helloeu@gig.live", "Level 1, 4 St Stephens Green Dublin, D02PD25 IRELAND"),
     ("UK", "hellouk@gig.live", None),
@@ -266,7 +266,7 @@ def header(active):
 
 def footer():
     nav = "".join(f'<li><a href="{h}">{E(t)}</a></li>' for t, h in NAV + [("Contact", "/contact/")])
-    mails = "".join(f'<li><span>{E(r)}</span><a href="mailto:{m}">{m}</a></li>' for r, m, _ in OFFICES if m)
+    mails = "".join(f'<li><span>{E(r)}</span><a href="mailto:{m}">{m}</a></li>' for r, m, _ in OFFICES if m and r != "Sydney")
     addrs = "".join(f"<li>{E(a)}</li>" for _, _, a in OFFICES if a)
     soc = "".join(f'<a href="{u}" target="_blank" rel="noopener noreferrer">{n}</a>' for n, u in SOCIAL)
     return f"""
