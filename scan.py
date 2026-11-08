@@ -26,7 +26,7 @@ INDICATORS = [
 ]
 
 ALLOWED_HOSTS = {
-    "www.gig.live", "gig.live", "gig.academy",
+    "www.gig.live", "gig.live", "gig.academy", "careers.gig.live",
     "fonts.googleapis.com", "fonts.gstatic.com", "player.vimeo.com",
     "www.facebook.com", "www.instagram.com", "www.linkedin.com",
     # Outbound links inside GIG's own stories and privacy policy.

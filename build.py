@@ -89,6 +89,7 @@ TEAM = [
 
 OFFICES = [
     ("Australia", "hello@gig.live", "Level 1, 20 Queensland Avenue Broadbeach Qld, 4218 AUSTRALIA"),
+    ("Sydney", None, "Level 1, 558 Pacific Highway St Leonards NSW, 2065 AUSTRALIA"),
     ("USA", "hellousa@gig.live", "5345 Towne Square Drive, Suite 260 Plano, TX 75024 USA"),
     ("EU", "helloeu@gig.live", "Level 1, 4 St Stephens Green Dublin, D02PD25 IRELAND"),
     ("UK", "hellouk@gig.live", None),
@@ -106,6 +107,7 @@ NAV = [
     ("People", "/people/"),
     ("Team", "/team/"),
     ("World", "/world/"),
+    ("Careers", "https://careers.gig.live"),
     ("GIG Academy", ACADEMY),
 ]
 
@@ -264,7 +266,7 @@ def header(active):
 
 def footer():
     nav = "".join(f'<li><a href="{h}">{E(t)}</a></li>' for t, h in NAV + [("Contact", "/contact/")])
-    mails = "".join(f'<li><span>{E(r)}</span><a href="mailto:{m}">{m}</a></li>' for r, m, _ in OFFICES)
+    mails = "".join(f'<li><span>{E(r)}</span><a href="mailto:{m}">{m}</a></li>' for r, m, _ in OFFICES if m)
     addrs = "".join(f"<li>{E(a)}</li>" for _, _, a in OFFICES if a)
     soc = "".join(f'<a href="{u}" target="_blank" rel="noopener noreferrer">{n}</a>' for n, u in SOCIAL)
     return f"""
@@ -375,7 +377,7 @@ def story_card(s):
     return f"""
 <article class="story-card reveal" data-cat="{s['cat']}">
   <a class="story-thumb" href="/stories/{s['slug']}/" tabindex="-1" aria-hidden="true">{img(s['hero'])}</a>
-  <div class="story-meta"><span class="tag">{"Appointments" if s["cat"] == "appointments" else "Blog Articles"}</span><time datetime="{s['date']}">{fmt_date(s['date'])}</time></div>
+  <div class="story-meta"><span class="tag">{"Appointments" if s["cat"] == "appointments" else "Blog Articles"}</span></div>
   <h3><a href="/stories/{s['slug']}/">{E(s['title'])}</a></h3>
   <p>{E(s['excerpt'])}</p>
   <a class="read-more" href="/stories/{s['slug']}/">Read more {arrow()}</a>
@@ -653,7 +655,7 @@ def story(s):
 <article class="story">
   <div class="wrap narrow">
     <a class="back" href="/world/">← All stories</a>
-    <div class="story-meta"><span class="tag">{"Appointments" if s["cat"] == "appointments" else "Blog Articles"}</span><time datetime="{s['date']}">{fmt_date(s['date'])}</time></div>
+    <div class="story-meta"><span class="tag">{"Appointments" if s["cat"] == "appointments" else "Blog Articles"}</span></div>
     <h1>{E(s['title'])}</h1>
   </div>
   <div class="wrap story-hero">{img(s['hero'], s['title'], eager=True)}</div>
@@ -669,7 +671,7 @@ def story(s):
 
 def contact():
     offices = "".join(
-        f'<div class="office"><span class="eyebrow">{E(r)}</span><a href="mailto:{m}">{m}</a>{f"<p>{E(a)}</p>" if a else ""}</div>'
+        f'<div class="office"><span class="eyebrow">{E(r)}</span>{f"<a href=\"mailto:{m}\">{m}</a>" if m else ""}{f"<p>{E(a)}</p>" if a else ""}</div>'
         for r, m, a in OFFICES)
     body = f"""
 {page_hero("Contact", "Talk", "to us", "If you have a question, comment or feedback for us please fill out the short form below and a member of our team will get back to you.", "hero-bg-contact")}
