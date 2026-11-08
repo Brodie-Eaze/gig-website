@@ -1,57 +1,22 @@
 [
- {
-  "slug": "gig-announces-new-general-manager-new-zealand",
-  "date": "2023-05-09",
-  "title": "GIG announces new General Manager New Zealand"
- },
- {
-  "slug": "getting-into-the-godzone-adventure-sports",
-  "date": "2022-09-09",
-  "title": "Getting into the GodZone Adventure Sports"
- },
- {
-  "slug": "gig-appoints-new-campaign-operations-manager-and-canterbury-general-manager",
-  "date": "2022-08-08",
-  "title": "GIG appoints new Campaign Operations Manager and Canterbury General Manager"
- },
- {
-  "slug": "gig-announces-a-change-in-leadership",
-  "date": "2021-03-15",
-  "title": "GIG announces a change in leadership"
- },
- {
-  "slug": "gig-appoints-new-vice-president-client-services-and-senior-client-relations-officer",
-  "date": "2020-07-06",
-  "title": "GiG appoints new Vice President, Client Services and Senior Client Relations Officer"
- },
- {
-  "slug": "an-introverts-guide-to-networking-why-making-connections-doesnt-have-to-be-hard-work",
-  "date": "2020-02-24",
-  "title": "An introvert’s guide to networking – why making connections doesn’t have to be hard work"
- },
- {
-  "slug": "leader-the-power-of-the-role-model",
-  "date": "2020-02-24",
-  "title": "Leader: The power of the role model"
- },
- {
-  "slug": "how-cultivating-relationships-helps-you-and-your-company-thrive",
-  "date": "2020-02-24",
-  "title": "How Cultivating Relationships Helps You (and Your Company) Thrive"
- },
- {
-  "slug": "the-rise-of-brand-purpose",
-  "date": "2020-02-24",
-  "title": "The rise of brand purpose"
- },
- {
-  "slug": "face-to-face-connection-is-vital-and-effective",
-  "date": "2020-02-24",
-  "title": "Face-to-face connection is vital (and effective)"
- },
- {
-  "slug": "the-positive-impact-of-supportive-work-environments-and-holistic-hr-practices",
-  "date": "2020-02-24",
-  "title": "The positive impact of supportive work environments and holistic HR practices"
- }
+  {
+    "slug": "getting-into-the-godzone-adventure-sports",
+    "date": "2022-09-09",
+    "title": "Getting into the GodZone Adventure Sports"
+  },
+  {
+    "slug": "the-rise-of-brand-purpose",
+    "date": "2020-02-24",
+    "title": "The rise of brand purpose"
+  },
+  {
+    "slug": "face-to-face-connection-is-vital-and-effective",
+    "date": "2020-02-24",
+    "title": "Face-to-face connection is vital (and effective)"
+  },
+  {
+    "slug": "the-positive-impact-of-supportive-work-environments-and-holistic-hr-practices",
+    "date": "2020-02-24",
+    "title": "The positive impact of supportive work environments and holistic HR practices"
+  }
 ]

@@ -656,11 +656,6 @@ def world():
 <section class="section">
   <div class="wrap">
     {heading("GIG World", "World", None, "From GIG Fundraising news to exciting activation events and inspiring stories from our agent and client network, this is what’s going on in the world of GIG.")}
-    <div class="filters reveal" role="group" aria-label="Filter stories" data-filters>
-      <button aria-pressed="true" data-filter="all">All</button>
-      <button aria-pressed="false" data-filter="appointments">Appointments</button>
-      <button aria-pressed="false" data-filter="blog">Blog Articles</button>
-    </div>
     <div class="story-grid" data-story-grid>{cards}</div>
   </div>
 </section>
