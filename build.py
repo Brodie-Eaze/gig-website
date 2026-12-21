@@ -729,6 +729,8 @@ def not_found():
   </div>
 </section>"""
     page("/404/", "Page not found | GIG", "This page isn’t here.", body)
+    # Cloudflare Pages needs a root 404.html, else it serves the homepage for unknown URLs.
+    (PUB / "404.html").write_bytes((PUB / "404" / "index.html").read_bytes())
 
 
 if __name__ == "__main__":
